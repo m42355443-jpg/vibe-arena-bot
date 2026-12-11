@@ -1,0 +1,4 @@
+wa-bridge/node_modules/
+wa-bridge/auth_info/
+__pycache__/
+*.pyc
